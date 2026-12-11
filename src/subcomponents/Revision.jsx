@@ -192,7 +192,7 @@ export default function RevisionAuditiva() {
 
             <div className="pt-4">
               <a
-                href="/adaptacion-de-audifonos"
+                href="/audifonos-tenerife"
                 className="group inline-flex items-center gap-2 text-lg font-semibold text-teal-600 hover:text-teal-700"
               >
                 Más información sobre adaptación de audífonos

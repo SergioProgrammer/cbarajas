@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import NavBar from "../components/NavBar.jsx";
+import SectionIndex from "../components/SectionIndex.astro";
+import Footer from "../components/Footer.jsx";
+import Chatbot from "../components/Chatbot.astro";
+import { specialties } from "../data/menu.js";
+---
+
+<Layout
+  title="Especialidades en Tenerife | Clínica Barajas"
+  description="Especialidades de otorrinolaringología y audiología en Clínica Barajas, Santa Cruz de Tenerife: otorrino, audiología, audífonos, acúfenos, audición y memoria, niños, vértigo y voz."
+  canonical="https://www.clinicabarajas.com/especialidades"
+>
+  <NavBar client:load />
+  <main class="pt-14 md:pt-24">
+    <SectionIndex
+      title="Especialidades"
+      intro="Otorrinolaringología y audiología para todas las edades, con más de 100 años de experiencia en Tenerife."
+      items={specialties}
+    />
+  </main>
+  <Footer />
+  <Chatbot />
+</Layout>

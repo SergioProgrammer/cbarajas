@@ -51,7 +51,7 @@ export default function AudiometryInfantil() {
           </h2>
           <ul className="list-disc text-xl list-inside space-y-1 text-gray-700">
             <li>Audiometría por refuerzo visual (niños 6 meses - 3 años)</li>
-            <li>Juego condicionados para niños en edad preescolar</li>
+            <li>Juego condicionado para niños en edad preescolar</li>
             <li>Audiometría tonal y vocal adaptada a la edad</li>
             <li>Pruebas objetivas como Otoemisiones acústicas (OEA)</li>
             <li>Potenciales evocados auditivos de tronco cerebral (PEATC)</li>

@@ -334,7 +334,7 @@ export default function TiposDeAudifonos() {
               Más información sobre revisión auditiva en Tenerife
             </a>
             <a
-              href="/adaptacion-de-audifonos"
+              href="/audifonos-tenerife"
               className="font-semibold text-teal-600 transition-colors duration-200 hover:text-cyan-600 hover:underline"
             >
               Más información sobre adaptación de audífonos

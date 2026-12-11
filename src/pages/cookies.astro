@@ -9,8 +9,8 @@ import Chatbot from "../components/Chatbot.astro";
  * La tabla de cookies debe mantenerse sincronizada con lo que realmente instala
  * la web (ver el script de consentimiento en src/layouts/Layout.astro).
  */
-const fechaVersion = "14/08/2026";
-const version = "V.2.0";
+const fechaVersion = "11/12/2026";
+const version = "V.3.0";
 
 const cookies = [
   {
@@ -223,8 +223,9 @@ const navegadores = [
         <p class="text-gray-700 mb-4">
           www.clinicabarajas.com utiliza <strong>cookies técnicas</strong> (necesarias para el
           funcionamiento del sitio y para recordar tu decisión sobre cookies) y
-          <strong>cookies de análisis</strong>. <strong>No utilizamos cookies publicitarias ni
-          de marketing.</strong>
+          <strong>cookies de análisis</strong>. Además, si lo aceptas, cargamos el mapa de
+          <strong>Google Maps</strong>, que puede instalar cookies de Google (ver más abajo).
+          <strong>No utilizamos cookies publicitarias ni de marketing.</strong>
         </p>
 
         <h3 class="text-xl font-semibold text-teal-600 mb-3">Cookies de análisis</h3>
@@ -277,6 +278,32 @@ const navegadores = [
           <span class="font-mono text-sm">cb-cookie-consent</span>. Se trata de un dispositivo de
           almacenamiento estrictamente necesario, exceptuado del consentimiento, que no se
           utiliza para identificarte ni para elaborar perfiles.
+        </p>
+        <p class="text-gray-700 mt-4">
+          <strong>Mapa de Google Maps (contenido de terceros).</strong> En las páginas con la
+          sección «Dónde encontrarnos» y en la página de Contacto mostramos la ubicación de la
+          clínica con Google Maps, servicio de Google Ireland Limited. El mapa
+          <strong>solo se carga si lo consientes</strong>: automáticamente, si aceptas la
+          categoría «Mapas» en el selector de cookies, o de forma puntual, si pulsas el botón
+          «Cargar mapa». En ese momento tu navegador se conecta con los servidores de Google, que
+          recibe datos como tu dirección IP y puede instalar sus propias cookies, de las que es
+          responsable Google conforme a su
+          <a
+            href="https://policies.google.com/technologies/cookies?hl=es"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-teal-600 hover:text-teal-800">política de cookies</a
+          >. El clic en «Cargar mapa» vale solo para esa visualización y no se guarda; la
+          aceptación de la categoría «Mapas» se conserva como el resto de tus preferencias y
+          puedes retirarla en cualquier momento desde «Configuración de cookies». Si no quieres cargar el
+          mapa, puedes usar el enlace «Abrir en Google Maps», que abre el servicio en una pestaña
+          nueva, fuera de esta web.
+        </p>
+        <p class="text-gray-700 mt-4">
+          Los enlaces a WhatsApp, Google Calendar (reserva de citas), redes sociales y otras webs
+          solo te llevan al servicio correspondiente cuando haces clic; esta web no carga
+          contenido de esos servicios ni instala sus cookies. El sello de Aixa Corpore del pie de
+          página se sirve desde nuestro propio dominio y no instala cookies.
         </p>
         <p class="text-gray-700 mt-4">
           Esta web, como la mayoría de los sitios web, incluye funcionalidades proporcionadas por

@@ -2,7 +2,7 @@ import { Facebook, Instagram } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-300 pt-12 pb-6">
+    <footer className="bg-gray-900 text-gray-300 pt-12 pb-28 md:pb-6">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Grid principal */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
@@ -18,13 +18,13 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 class="text-lg font-semibold text-white mb-4">Enlaces rápidos</h3>
-              <ul class="space-y-2">
-                <li><a href="/laclinica" class="hover:text-white transition">La Clínica</a></li>
-                <li><a href="/otorrino" class="hover:text-white transition">Especialidades</a></li>
-                <li><a href="/audiologia" class="hover:text-white transition">Pruebas Clínicas</a></li>
-                <li><a href="https://fundacionbarajas.es" class="hover:text-white transition">Fundación Barajas</a></li>
-                <li><a href="/contacto" class="hover:text-white transition">Contacto</a></li>
+            <h3 className="text-lg font-semibold text-white mb-4">Enlaces rápidos</h3>
+              <ul className="space-y-2">
+                <li><a href="/laclinica" className="hover:text-white transition">La Clínica</a></li>
+                <li><a href="/especialidades" className="hover:text-white transition">Especialidades</a></li>
+                <li><a href="/pruebas-clinicas" className="hover:text-white transition">Pruebas Clínicas</a></li>
+                <li><a href="https://fundacionbarajas.es" className="hover:text-white transition">Fundación Barajas</a></li>
+                <li><a href="/contacto" className="hover:text-white transition">Contacto</a></li>
             </ul>
           </div>
 
@@ -33,7 +33,7 @@ export default function Footer() {
             <h3 className="text-lg font-semibold text-white mb-4">Contacto</h3>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2">
-                📍 <span>Clínica Barajas, C. de Perez de Rozas, 8, 38004 Santa Cruz de Tenerife</span>
+                📍 <span>Clínica Barajas, C. de Pérez de Rozas, 8, 38004 Santa Cruz de Tenerife</span>
               </li>
               <li className="flex items-start gap-2">
                 📞 <span><a href="tel:+34922275488" className="hover:text-white transition">922 275 488</a> <span className="text-teal-400">· Atención 24 h</span></span>
@@ -57,7 +57,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-2">
-                ✉️ <a href="mailto:clinicabarajas@gmail.com" className="hover:text-white transition">clinicabarajas@gmail.com</a>
+                ✉️ <a href="mailto:info@clinicabarajas.com" className="hover:text-white transition">info@clinicabarajas.com</a>
               </li>
             </ul>
           </div>
@@ -106,13 +106,13 @@ export default function Footer() {
 
         <div className="mb-8 rounded-2xl bg-white px-6 py-6 text-center shadow-sm">
           <h3 className="mx-auto max-w-4xl text-center text-base font-semibold uppercase tracking-[0.12em] text-gray-800 md:text-lg">
-            Apoyo a la Dual en su fase formativa fuera del centro educativo
+            Apoyo a la FP Dual en su fase formativa fuera del centro educativo
           </h3>
           <p className="mx-auto mt-5 max-w-4xl text-sm leading-relaxed text-gray-600 md:text-[15px]">
-            Esta empresa u organismo equiparado participa en esta actuacion participando en
-            la formacion del alumnado de ciclos formativos de grado medio y superior de
-            centros educativos sostenidos con fondos publicos que participan en Proyectos de
-            Formacion Profesional Dual.
+            Esta empresa u organismo equiparado participa en esta actuación, colaborando en
+            la formación del alumnado de ciclos formativos de grado medio y superior de
+            centros educativos sostenidos con fondos públicos que participan en Proyectos de
+            Formación Profesional Dual.
           </p>
           <div className="mx-auto mt-6 flex max-w-3xl flex-wrap items-center justify-center gap-6 md:gap-10">
             <img
@@ -169,7 +169,28 @@ export default function Footer() {
               Configuración de cookies
             </a>
           </div>
-          <p>&copy; 2025 Clínica Barajas. Todos los derechos reservados. <a href="https://www.instagram.com/sqstudiodm/" className="hover:text-white transition"> Web SQStudio</a></p>
+          {/*
+            Sello de adecuación web de Aixa Corpore (válido hasta 07/2027).
+            Se sirve desde nuestro dominio en lugar del script de Aixa para no
+            enviar datos de los visitantes a terceros.
+          */}
+          <a
+            href="https://www.aixacorpore.es"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mx-auto mb-4 inline-block rounded-full bg-white p-1.5 transition hover:opacity-90"
+            title="Web revisada por Aixa Corpore · protección de datos (hasta 07/2027)"
+          >
+            <img
+              src="/sellos/aixa-corpore-202707.png"
+              alt="Sello de adecuación web de Aixa Corpore: web revisada hasta 07/2027"
+              width="130"
+              height="130"
+              loading="lazy"
+              className="h-28 w-28 md:h-[130px] md:w-[130px]"
+            />
+          </a>
+          <p>&copy; <span data-current-year>{new Date().getFullYear()}</span> Clínica Barajas. Todos los derechos reservados. <a href="https://www.instagram.com/sqstudiodm/" className="hover:text-white transition"> Web SQStudio</a></p>
         </div>
       </div>
     </footer>

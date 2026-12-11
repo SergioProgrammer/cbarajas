@@ -17,7 +17,7 @@ export default function OtorrinoHero() {
         { subtitle: "Otitis", desc: "Inflamación del oído causada por infecciones, alergias o limpieza excesiva. Síntomas: dolor, fiebre y pérdida de audición." },
         { subtitle: "Otitis media serosa", desc: "Acumulación de líquido en el oído medio por mala ventilación." },
         { subtitle: "Hipoacusia o pérdida de audición", desc: "Puede pasar desapercibida en silencio, pero afecta en ambientes ruidosos. Puede deberse a tapón de cera, enfermedades neurológicas o tumores." },
-        { subtitle: "Sordera profunda o cofósis", desc: "Pérdida auditiva total. A veces requiere implante coclear." },
+        { subtitle: "Sordera profunda o cofosis", desc: "Pérdida auditiva total. A veces requiere implante coclear." },
         { subtitle: "Acúfenos / Tinnitus", desc: "Ruidos en los oídos de múltiples causas." },
         { subtitle: "Otoesclerosis", desc: "Fijación del estribo que provoca sordera y mareos. Tratamiento quirúrgico." },
         { subtitle: "Vértigos y Trastornos del equilibrio", desc: "Sensación de giro o inestabilidad. Puede estar relacionado con enfermedad de Ménière o lesiones vestibulares." },
@@ -46,7 +46,7 @@ export default function OtorrinoHero() {
       content: [
         { subtitle: "Amigdalitis", desc: "Frecuente en niños, debe diferenciarse de la bacteriana." },
         { subtitle: "Hipertrofia amigdalina", desc: "Provoca apnea del sueño." },
-        { subtitle: "Amígdalas con tonsolitos", desc: "Restos de comida que producen mal aliento." },
+        { subtitle: "Amígdalas con tonsilolitos", desc: "Restos de comida que producen mal aliento." },
         { subtitle: "Otros", desc: "Dolores de garganta, dificultad para tragar o respirar, tos crónica, lesiones en el cuello y cáncer de garganta/laringe." }
       ]
     },

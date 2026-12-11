@@ -177,15 +177,6 @@ export default function AudifonosTenerife() {
               ))}
             </ul>
 
-            <div className="pt-4">
-              <a
-                href="/adaptacion-de-audifonos"
-                className="group inline-flex items-center gap-2 text-teal-600 font-semibold hover:text-teal-700 text-lg"
-              >
-                Más información
-                <span className="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-              </a>
-            </div>
           </div>
         </motion.div>
 

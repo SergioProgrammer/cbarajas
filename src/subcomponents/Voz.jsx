@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 
 export default function VozSeccion() {
   const [selected, setSelected] = useState(null);
-  const [activeTab, setActiveTab] = useState("GRABS");
+  const [activeTab, setActiveTab] = useState("GRBAS");
 
   const secciones = [
     {
@@ -21,7 +21,7 @@ El diagnóstico precoz es fundamental para prevenir complicaciones y recuperar l
     },
     {
       image: "/enfermedades/lineas.png",
-      title: "Percepción GRABS",
+      title: "Percepción GRBAS",
       description:
         "Método clínico de evaluación perceptiva de la voz utilizado internacionalmente.",
       bullets: [
@@ -32,7 +32,7 @@ El diagnóstico precoz es fundamental para prevenir complicaciones y recuperar l
         "Estabilidad tonal"
       ],
       fullText: {
-        GRABS: `El protocolo GRABS (o GRBAS) valora perceptivamente la voz en cinco parámetros: Grado, Rugosidad, Soplo/Aire, Astenia y Tensión. Es una herramienta fundamental para medir la severidad de la disfonía y planificar un tratamiento individualizado.`
+        GRBAS: `El protocolo GRBAS valora perceptivamente la voz en cinco parámetros: Grado, Rugosidad, Soplo/Aire, Astenia y Tensión. Es una herramienta fundamental para medir la severidad de la disfonía y planificar un tratamiento individualizado.`
       }
     },
     {
@@ -113,10 +113,10 @@ Permite detectar alteraciones mínimas y lesiones que no se aprecian en una lari
             </div>
 
             <div className="p-8 overflow-y-auto max-h-[calc(90vh-14rem)]">
-              {selected.title === "Percepción GRABS" ? (
+              {selected.title === "Percepción GRBAS" ? (
                 <>
                   <div className="flex mb-6 border-b border-teal-200">
-                    {["GRABS"].map(tab => (
+                    {["GRBAS"].map(tab => (
                       <button
                         key={tab}
                         onClick={() => setActiveTab(tab)}

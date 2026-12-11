@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import MapConsent from "./MapConsent.jsx";
 import { MapPin, Phone, Mail, Clock, Send, CheckCircle, AlertCircle, Facebook, Instagram } from "lucide-react";
 
 export default function Contacto() {
@@ -79,7 +80,7 @@ Teléfono: ${formData.telefono || 'No proporcionado'}
 Mensaje:
 ${formData.mensaje}`;
 
-    const mailtoLink = `mailto:clinicabarajas@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailtoLink = `mailto:info@clinicabarajas.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     
     // Abrir cliente de email
     window.location.href = mailtoLink;
@@ -175,8 +176,8 @@ ${formData.mensaje}`;
                   <h3 className="text-lg font-semibold text-gray-800">Email</h3>
                 </div>
                 <div className="text-gray-600 leading-relaxed">
-                  <a href="mailto:clinicabarajas@gmail.com" className="hover:text-teal-700 transition-colors">
-                    clinicabarajas@gmail.com
+                  <a href="mailto:info@clinicabarajas.com" className="hover:text-teal-700 transition-colors">
+                    info@clinicabarajas.com
                   </a>
                 </div>
                 <p className="text-sm text-gray-500 mt-1">Consultas generales</p>
@@ -208,18 +209,10 @@ ${formData.mensaje}`;
             <div className="bg-white p-4 rounded-xl shadow-lg">
               <h3 className="text-lg font-semibold text-gray-800 mb-4">Nuestra Ubicación</h3>
               <div className="rounded-lg overflow-hidden shadow-md">
-                <iframe
-                  src="https://www.google.com/maps?q=C.+de+Perez+de+Rozas,+8,+38004+Santa+Cruz+de+Tenerife&output=embed"
-                  width="100%"
-                  height="300"
-                  allowFullScreen=""
-                  loading="lazy"
-                  className="border-0 w-full"
-                  title="Mapa Clínica Barajas"
-                ></iframe>
+                <MapConsent height={300} />
               </div>
               <p className="text-sm text-gray-500 mt-3 text-center">
-                Haz clic en el mapa para ver direcciones detalladas
+                Pulsa «Cargar mapa» o ábrelo en Google Maps para ver cómo llegar
               </p>
             </div>
           </div>
@@ -299,8 +292,8 @@ ${formData.mensaje}`;
                   y ponernos en contacto contigo. Legitimación: tu consentimiento. Destinatarios:
                   no se ceden datos a terceros salvo obligación legal. Derechos: acceso,
                   rectificación, supresión, limitación, oposición y portabilidad escribiendo a{' '}
-                  <a href="mailto:clinicabarajas@gmail.com" className="text-teal-700 underline">
-                    clinicabarajas@gmail.com
+                  <a href="mailto:info@clinicabarajas.com" className="text-teal-700 underline">
+                    info@clinicabarajas.com
                   </a>
                   . Información adicional en nuestra{' '}
                   <a href="/politica-privacidad" className="text-teal-700 underline">

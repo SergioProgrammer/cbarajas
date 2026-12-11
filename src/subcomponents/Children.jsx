@@ -90,7 +90,7 @@ export default function AudiometryInfantil() {
             ]}
           >
             <a
-              href="/adaptacion-de-audifonos"
+              href="/audifonos-tenerife"
               className="inline-flex items-center mt-5 font-semibold text-teal-700 hover:text-teal-800 hover:underline"
             >
               Más información sobre audífonos en Tenerife para adultos

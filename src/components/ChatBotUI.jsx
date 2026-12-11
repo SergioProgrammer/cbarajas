@@ -10,7 +10,7 @@ export default function SimpleChatBot() {
       text:
         "¡Hola! Estás hablando con un asistente virtual automático de Clínica Barajas 🤖 " +
         "No es un profesional sanitario y no ofrece diagnósticos ni consejo médico: " +
-        "sólo te ayuda a reservar tu cita. ¿Qué servicio deseas reservar?"
+        "solo te ayuda a reservar tu cita. ¿Qué servicio deseas reservar?"
     }
   ]);
 
@@ -73,7 +73,7 @@ export default function SimpleChatBot() {
       options: [
         { value: "adeslas", label: "Adeslas", image: "/aseguradoras/adeslas.svg" },
         { value: "caser", label: "Caser", image: "/aseguradoras/caser.png" },
-        { value: "santalucia", label: "Santa Lucía", image: "/aseguradoras/santalucia.svg" },
+        { value: "santalucia", label: "Santalucía", image: "/aseguradoras/santalucia.svg" },
         { value: "dkv", label: "DKV", image: "/aseguradoras/dkv.png" },
         { value: "hna", label: "HNA", image: "/aseguradoras/hna.png" },
         { value: "aura", label: "Aura", image: "/aseguradoras/aura.png" },
@@ -179,8 +179,8 @@ export default function SimpleChatBot() {
             className="flex items-center gap-3 bg-teal-700 text-white px-6 py-4 rounded-full shadow-2xl hover:bg-teal-800 hover:scale-105 transition-all"
           >
             <MessageCircle className="w-6 h-6" />
-            <span className="font-semibold text-lg">Reserva Cita</span>
-            <span className="sr-only">con nuestro asistente virtual automático</span>
+            <span className="font-semibold text-lg">Reserva cita</span>
+            <span className="sr-only"> con nuestro asistente virtual</span>
           </button>
         </div>
       )}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/adaptacion-de-audifonos/:path*",
+      "destination": "/audifonos-tenerife",
+      "statusCode": 301
+    },
+    {
+      "source": "/adaptacion-de-audifonos",
+      "destination": "/audifonos-tenerife",
+      "statusCode": 301
+    }
+  ]
+}

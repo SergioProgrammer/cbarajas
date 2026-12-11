@@ -45,7 +45,7 @@ const reviews = [
 
 // Componente del logotipo de Google en SVG 
 const GoogleLogo = ({ height = "40" }) => (
-  <svg width={height * 2.72} height={height} viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg">
+  <svg width={height * 2.72} height={height} viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <g fill="none" fillRule="evenodd">
       {/* G - Azul */}
       <path d="M35.29 41.41V32H67c.31 1.64.47 3.58.47 5.68 0 7.06-1.93 15.79-8.15 22.01-6.05 6.3-13.78 9.66-24.02 9.66C16.32 69.35.36 53.89.36 34.91.36 15.93 16.32.47 35.3.47c10.5 0 17.98 4.12 23.6 9.49l-6.64 6.64c-4.03-3.78-9.49-6.72-16.97-6.72-13.86 0-24.7 11.17-24.7 25.03 0 13.86 10.84 25.03 24.7 25.03 8.99 0 14.11-3.61 17.39-6.89 2.66-2.66 4.41-6.46 5.1-11.65l-22.49.01z" fill="#4285F4"/>
@@ -64,10 +64,21 @@ const GoogleLogo = ({ height = "40" }) => (
 );
 
 
+// Avatar con la inicial generado en local (SVG en data URI), sin pedir nada a
+// servicios externos: así no se envían datos de los visitantes a terceros.
+const AVATAR_COLORS = ["#0d9488", "#0f766e", "#2563eb", "#7c3aed", "#db2777", "#ea580c", "#16a34a"];
+
 const getAvatarUrl = (name, photoUrl) => {
   if (photoUrl) return photoUrl;
   const initial = name.charAt(0).toUpperCase();
-  return `https://ui-avatars.com/api/?name=${initial}&background=random&color=fff&size=128&bold=true`;
+  const hash = [...name].reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const color = AVATAR_COLORS[hash % AVATAR_COLORS.length];
+  const svg =
+    `<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">` +
+    `<rect width="128" height="128" fill="${color}"/>` +
+    `<text x="50%" y="50%" dy=".35em" text-anchor="middle" fill="#fff" ` +
+    `font-family="Arial, sans-serif" font-size="60" font-weight="700">${initial}</text></svg>`;
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
 };
 
 export default function OpinionCarousel() {
@@ -94,9 +105,9 @@ export default function OpinionCarousel() {
           gap: "15px",
           flexWrap: "wrap"
         }}>
-          <span>Reseñas de</span>
+          <span>Reseñas de nuestros pacientes</span>
+          <span className="sr-only">en Google</span>
           <GoogleLogo height="40" />
-          <span>de nuestros pacientes</span>
         </h2>
 
         <Swiper

@@ -187,7 +187,7 @@ export default function PotencialesEvocadosAuditivos() {
               Delgado Hernández, J., Zenker Castro, F., & Barajas de Prat, J. J.
               (2003). Normalización de los Potenciales Evocados Auditivos del
               Tronco Cerebral I: Resultados en una muestra de adultos
-              normoyentes. <em>Auditio: Revsita Electrónica de Audiología</em>,
+              normoyentes. <em>Auditio: Revista Electrónica de Audiología</em>,
               2(11), 13–18. <a href="https://journal.auditio.com/auditio/article/view/20" className="text-teal-500 hover:underline">leer más</a>
             </li>
             <li>

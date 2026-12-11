@@ -4,37 +4,44 @@ const services = [
   {
     title: "Otorrinolaringología",
     description:
-      "Diagnóstico y Diagnóstico y tratamiento de las enfermedades de cuello, garganta, nariz y oído. En nuestro centro somos especialistas en enfermedades como otitis, amigdalitis o rinitis así como el diagnóstico médico de la sordera, hipoacusia o el vértigo y problemas de equilibrio.",
+      "Diagnóstico y tratamiento de las enfermedades de cuello, garganta, nariz y oído. En nuestro centro somos especialistas en enfermedades como otitis, amigdalitis o rinitis así como el diagnóstico médico de la sordera, hipoacusia o el vértigo y problemas de equilibrio.",
     image: "/especialidades/otorrinolaringologia.webp",
     link: "/otorrino",
   },
   {
     title: "Pérdida de Audición",
     description:
-      "Estudio de la pérdida auditiva en adultos, niños y recién nacidos. La sordera en distinto grado puede complicar severamente la vida de quien la padece. En nuestro centro somos especialistas en el diagnostico, tratamiento y seguimiento de la audición a lo largo de toda la vida del paciente.",
+      "Estudio de la pérdida auditiva en adultos, niños y recién nacidos. La sordera en distinto grado puede complicar severamente la vida de quien la padece. En nuestro centro somos especialistas en el diagnóstico, tratamiento y seguimiento de la audición a lo largo de toda la vida del paciente.",
     image: "/especialidades/perdida-audicion.webp",
     link: "/audiologia",
   },
   {
     title: "Audífonos",
     description:
-      "Adaptación de audífonos con un enfoque profesional centrándonos en las necesidades clínicas de cada paciente. Nuestro compromiso con un diagnóstico preciso y un seguimiento clínico exhaustivo nos permite asegurar una adaptación óptima durante un largo periódo de tiempo. Contamos con especialistas capacitados en atender tanto a niños como a adultos.",
+      "Adaptación de audífonos con un enfoque profesional centrándonos en las necesidades clínicas de cada paciente. Nuestro compromiso con un diagnóstico preciso y un seguimiento clínico exhaustivo nos permite asegurar una adaptación óptima durante un largo periodo de tiempo. Contamos con especialistas capacitados en atender tanto a niños como a adultos.",
     image: "/especialidades/audifonos.webp",
-    link: "/adaptacion-de-audifonos",
+    link: "/audifonos-tenerife",
   },
   {
     title: "Vértigo",
     description:
-      "Diagnóstico y rehabilitación de los trastornos del equilibrio, vértigos y mareos. Contamos con la tecnología para el diagnóstico única en Canarias. Estudiamos y tratamos patología vestibular como la enfermedad de Ménière, la neuritis vestibular, o el Vertigo Paroxistico Beningno.",
+      "Diagnóstico y rehabilitación de los trastornos del equilibrio, vértigos y mareos. Contamos con tecnología diagnóstica única en Canarias. Estudiamos y tratamos patología vestibular como la enfermedad de Ménière, la neuritis vestibular, o el vértigo posicional paroxístico benigno (VPPB).",
     image: "/especialidades/vertigo.webp",
     link: "/vertigo-trastornos",
   },
   {
     title: "Ruido en los Oídos",
     description:
-      "Los ruidos en los oídos de manera ocasional o constante pueden ser motivo de malestar y causar problemas como imsonio o dificultades para oír. En nuestro centro estudiamos el ruido en los oídos, el acúfeno o tinnitus, mediante la tecnología más avanzada indicando el tratamiento mas apropiado para cada paciente.",
+      "Los ruidos en los oídos de manera ocasional o constante pueden ser motivo de malestar y causar problemas como insomnio o dificultades para oír. En nuestro centro estudiamos el ruido en los oídos, el acúfeno o tinnitus, mediante la tecnología más avanzada indicando el tratamiento más apropiado para cada paciente.",
     image: "/especialidades/ruido-oido.webp",
-    link: "/otorrino",
+    link: "/acufenos-tenerife",
+  },
+  {
+    title: "Audición y Memoria",
+    description:
+      "La pérdida auditiva no tratada se relaciona con un mayor riesgo de deterioro cognitivo. Ofrecemos un chequeo combinado de oído y memoria para personas mayores de 60 años, con seguimiento y apoyo a la familia.",
+    image: "/instalaciones/cabina.webp",
+    link: "/audicion-y-memoria",
   },
   {
     title: "Niños y Recién Nacidos",
@@ -178,12 +185,12 @@ export default function Services() {
             </span>
           </h2>
 
-          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="flex flex-wrap justify-center gap-10">
             {services.map((service, i) => (
               <a
                 key={service.title}
                 href={service.link}
-                className="card-container block"
+                className="card-container block w-full sm:w-[calc(50%-1.25rem)] lg:w-[calc(33.333%-1.667rem)]"
                 data-aos="fade-up"
                 data-aos-delay={i * 100}
               >

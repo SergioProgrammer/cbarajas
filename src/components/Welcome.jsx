@@ -16,26 +16,14 @@ export default function HeroClinica() {
           transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
           className="text-white/90 text-xl md:text-2xl leading-relaxed mb-12 max-w-3xl mx-auto"
         >
-          <span className="hidden md:inline">
-            En <span className="font-semibold text-white">Clínica Barajas</span>{" "}
-            somos el centro de referencia en{" "}
-            <span className="font-semibold text-white">
-              otorrinolaringología
-            </span>{" "}
-            en Tenerife y las Islas Canarias. Nuestro equipo multidisciplinar de
-            otorrinos y audiólogos combina una{" "}
-            <span className="font-semibold text-white">
-              experiencia centenaria
-            </span>{" "}
-            con tecnología de vanguardia para brindarte el mejor diagnóstico y
-            tratamiento en:
-          </span>
-          <span className="md:hidden">
-            <span className="font-semibold text-white">Clínica Barajas</span>,{" "}
-            centro de referencia en{" "}
-            <span className="font-semibold text-white">otorrinolaringología</span>{" "}
-            en Canarias. Especialistas en:
-          </span>
+          En <span className="font-semibold text-white">Clínica Barajas</span>{" "}
+          somos el centro de referencia en{" "}
+          <span className="font-semibold text-white">otorrinolaringología</span>{" "}
+          en Tenerife y las Islas Canarias. Nuestro equipo multidisciplinar de
+          otorrinos y audiólogos combina una{" "}
+          <span className="font-semibold text-white">experiencia centenaria</span>{" "}
+          con tecnología de vanguardia para brindarte el mejor diagnóstico y
+          tratamiento en:
         </motion.p>
 
         {/* Lista de servicios */}

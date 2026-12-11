@@ -10,7 +10,9 @@
  */
 
 export const CONSENT_STORAGE_KEY = "cb-cookie-consent";
-export const CONSENT_VERSION = 2;
+// v3: nueva categoría «maps» (Google Maps). Al cambiar la versión se vuelve a
+// pedir el consentimiento, ya que hay una finalidad nueva.
+export const CONSENT_VERSION = 3;
 
 // La política de cookies informa de un máximo de 24 meses de conservación.
 export const CONSENT_MAX_AGE_MS = 24 * 30 * 24 * 60 * 60 * 1000;
@@ -22,6 +24,7 @@ export const OPEN_COOKIE_SETTINGS_EVENT = "cb-open-cookie-settings";
 export const DEFAULT_PREFERENCES = {
   necessary: true,
   analytics: false,
+  maps: false,
 };
 
 /**

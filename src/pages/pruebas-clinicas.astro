@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import NavBar from "../components/NavBar.jsx";
+import SectionIndex from "../components/SectionIndex.astro";
+import Footer from "../components/Footer.jsx";
+import Chatbot from "../components/Chatbot.astro";
+import { clinicalTests } from "../data/menu.js";
+---
+
+<Layout
+  title="Pruebas Clínicas en Tenerife | Clínica Barajas"
+  description="Pruebas clínicas de audición y equilibrio en Clínica Barajas, Santa Cruz de Tenerife: audiometría, timpanometría, otoemisiones, potenciales evocados y pruebas vestibulares."
+  canonical="https://www.clinicabarajas.com/pruebas-clinicas"
+>
+  <NavBar client:load />
+  <main class="pt-14 md:pt-24">
+    <SectionIndex
+      title="Pruebas Clínicas"
+      intro="Pruebas diagnósticas de audición y equilibrio realizadas en nuestras propias instalaciones."
+      items={clinicalTests}
+    />
+  </main>
+  <Footer />
+  <Chatbot />
+</Layout>

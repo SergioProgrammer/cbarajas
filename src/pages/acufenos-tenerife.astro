@@ -1,0 +1,159 @@
+---
+import Layout from "../layouts/Layout.astro";
+import NavBar from "../components/NavBar.jsx";
+import BookingCta from "../components/BookingCta.astro";
+import Contact from "../components/Contact.astro";
+import Footer from "../components/Footer.jsx";
+import Chatbot from "../components/Chatbot.astro";
+
+const siteUrl = "https://www.clinicabarajas.com";
+const pageTitle = "Acúfenos y tinnitus en Tenerife | Clínica Barajas";
+const pageDescription =
+  "Diagnóstico y tratamiento de acúfenos, pitidos y zumbidos en los oídos en Santa Cruz de Tenerife. Estudio audiológico completo y tratamiento personalizado.";
+const canonicalUrl = `${siteUrl}/acufenos-tenerife`;
+const heroImage = "/especialidades/ruido-oido.webp";
+
+const studySteps = [
+  "Consulta con el otorrinolaringólogo y exploración del oído.",
+  "Audiometría completa, incluidas frecuencias altas.",
+  "Acufenometría: medimos el tono y la intensidad de su acúfeno.",
+  "Pruebas complementarias si hacen falta: timpanometría, otoemisiones o potenciales evocados auditivos.",
+  "Cuestionario del impacto del acúfeno en su vida diaria.",
+];
+
+const treatments = [
+  "Tratamiento de la causa médica, cuando la hay.",
+  "Audífonos, que en muchos pacientes reducen o enmascaran el acúfeno.",
+  "Terapia sonora con generadores de sonido.",
+  "Orientación y apoyo psicológico para reducir la molestia y mejorar el sueño.",
+  "Seguimiento periódico para medir la evolución.",
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: pageTitle,
+      description: pageDescription,
+      inLanguage: "es",
+      isPartOf: { "@type": "WebSite", "@id": `${siteUrl}/#website`, url: siteUrl },
+      about: {
+        "@type": "MedicalCondition",
+        name: "Acúfenos",
+        alternateName: "Tinnitus",
+      },
+      publisher: { "@type": "MedicalClinic", "@id": siteUrl, name: "Clínica Barajas" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Inicio", item: `${siteUrl}/` },
+        { "@type": "ListItem", position: 2, name: "Especialidades", item: `${siteUrl}/especialidades` },
+        { "@type": "ListItem", position: 3, name: "Acúfenos", item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<Layout
+  title={pageTitle}
+  description={pageDescription}
+  canonical={canonicalUrl}
+  ogType="article"
+  ogImage={`${siteUrl}${heroImage}`}
+  schema={schema}
+>
+  <NavBar client:load />
+
+  <main class="pt-14 md:pt-24">
+    <header class="relative overflow-hidden bg-teal-600 text-white px-6 lg:px-16 py-14 lg:py-20">
+      <div class="absolute -top-20 -left-16 w-72 h-72 bg-white/10 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-20 -right-16 w-80 h-80 bg-teal-300/20 rounded-full blur-3xl"></div>
+
+      <div class="relative max-w-6xl mx-auto grid lg:grid-cols-[1.2fr_0.8fr] gap-10 items-center">
+        <div>
+          <p class="uppercase tracking-[0.2em] text-sm text-teal-100 mb-4">Especialidades · Clínica Barajas</p>
+          <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-6">
+            Acúfenos y tinnitus: ruidos en los oídos
+          </h1>
+          <p class="text-lg leading-relaxed text-teal-50">
+            Pitidos, zumbidos, siseos o latidos que solo oye usted. El acúfeno (o tinnitus) es muy
+            frecuente y puede afectar al sueño, la concentración y el estado de ánimo. No es una
+            enfermedad en sí, sino un síntoma, y por eso lo primero es encontrar su origen.
+          </p>
+        </div>
+        <div class="bg-white/10 rounded-3xl p-3 shadow-2xl">
+          <img
+            src={heroImage}
+            alt="Paciente con ruidos en los oídos"
+            class="w-full h-64 md:h-[360px] object-cover rounded-2xl"
+            width="1024"
+            height="683"
+          />
+        </div>
+      </div>
+    </header>
+
+    <div class="px-6 lg:px-16 py-14 bg-slate-50">
+      <div class="max-w-5xl mx-auto space-y-8">
+        <article class="bg-white rounded-2xl shadow-lg border border-slate-100 p-7 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-teal-700 mb-4">¿Por qué aparecen?</h2>
+          <p class="text-gray-700 leading-relaxed">
+            La causa más habitual es una pérdida auditiva, a menudo sin que el paciente la haya
+            notado. También pueden influir la exposición al ruido, tapones de cera, otitis, la
+            enfermedad de Ménière, algunos medicamentos, problemas de la mandíbula o cervicales,
+            y el estrés.
+          </p>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-lg border border-slate-100 p-7 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-teal-700 mb-4">Cómo lo estudiamos</h2>
+          <ol class="space-y-3">
+            {studySteps.map((step, i) => (
+              <li class="flex items-start gap-3 text-gray-700 leading-relaxed">
+                <span class="flex-none w-7 h-7 rounded-full bg-teal-600 text-white text-sm font-bold flex items-center justify-center">{i + 1}</span>
+                <span>{step}</span>
+              </li>
+            ))}
+          </ol>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-lg border border-slate-100 p-7 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-teal-700 mb-4">Tratamiento</h2>
+          <p class="text-gray-700 leading-relaxed mb-4">
+            No hay una solución única, pero la mayoría de los pacientes mejoran mucho con un plan
+            adecuado:
+          </p>
+          <ul class="space-y-2">
+            {treatments.map((item) => (
+              <li class="flex items-start gap-2 text-gray-700">
+                <svg class="w-4 h-4 text-teal-600 mt-1 flex-none" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </article>
+
+        <article class="bg-amber-50 rounded-2xl shadow-lg border border-amber-200 p-7 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-amber-800 mb-4">¿Cuándo consultar cuanto antes?</h2>
+          <p class="text-gray-800 leading-relaxed">
+            Si el acúfeno aparece de repente, solo en un oído, late al ritmo del corazón o va
+            acompañado de pérdida de audición o vértigo, pida cita lo antes posible.
+          </p>
+        </article>
+      </div>
+    </div>
+
+    <BookingCta />
+    <Contact />
+  </main>
+
+  <Footer />
+  <Chatbot />
+</Layout>

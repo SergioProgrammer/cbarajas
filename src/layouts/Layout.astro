@@ -6,6 +6,9 @@ const siteUrl = "https://www.clinicabarajas.com";
 
 // Identificador de Google Analytics. Sólo se carga tras el consentimiento.
 const gaMeasurementId = "G-WKYK6JNLBS";
+// La etiqueta anterior envía datos también a este flujo enlazado (cookie
+// _ga_1KW8YTV7PT). Ambos se bloquean si se rechazan o retiran las analíticas.
+const gaLinkedIds = ["G-1KW8YTV7PT"];
 
 const defaultTitle =
   "Clínica Barajas – Especialistas en otorrinolaringología y audiología en Tenerife";
@@ -24,7 +27,7 @@ const defaultSchema = {
   priceRange: "€€",
   address: {
   "@type": "PostalAddress",
-  streetAddress: "C. de Perez de Rozas, 8",
+  streetAddress: "C. de Pérez de Rozas, 8",
   addressLocality: "Santa Cruz de Tenerife",
   postalCode: "38004",
   addressCountry: "ES",
@@ -126,10 +129,10 @@ const {
       Google Analytics NO se carga hasta que el usuario acepta expresamente las
       cookies analíticas. Mantener sincronizada la clave con src/lib/consent.js.
     -->
-    <script is:inline define:vars={{ gaMeasurementId }}>
+    <script is:inline define:vars={{ gaMeasurementId, gaLinkedIds }}>
       (function () {
         var STORAGE_KEY = "cb-cookie-consent";
-        var CONSENT_VERSION = 2;
+        var CONSENT_VERSION = 3;
         var MAX_AGE_MS = 24 * 30 * 24 * 60 * 60 * 1000; // 24 meses
 
         window.dataLayer = window.dataLayer || [];
@@ -163,7 +166,8 @@ const {
           document.head.appendChild(script);
 
           gtag("js", new Date());
-          gtag("config", gaMeasurementId, { anonymize_ip: true });
+          // cookie_expires: 13 meses, como indica la Política de Cookies.
+          gtag("config", gaMeasurementId, { cookie_expires: 34128000 });
         }
 
         // Elimina las cookies de Google Analytics si se retira el consentimiento.
@@ -187,8 +191,17 @@ const {
           });
         }
 
+        // Interruptor oficial de Google: con ga-disable-<ID> = true, gtag.js
+        // deja de enviar datos aunque ya se haya cargado en la página.
+        function setAnalyticsDisabled(disabled) {
+          [gaMeasurementId].concat(gaLinkedIds || []).forEach(function (id) {
+            if (id) window["ga-disable-" + id] = disabled;
+          });
+        }
+
         function apply(preferences) {
           var analytics = !!(preferences && preferences.analytics);
+          setAnalyticsDisabled(!analytics);
 
           gtag("consent", "update", {
             analytics_storage: analytics ? "granted" : "denied",
@@ -232,5 +245,11 @@ const {
   <body class="font-sans text-gray-800 antialiased">
     <slot />
     <CookieBanner client:load />
+    <script is:inline>
+      // Año del copyright siempre actualizado, aunque la página sea estática.
+      document.querySelectorAll("[data-current-year]").forEach(function (el) {
+        el.textContent = String(new Date().getFullYear());
+      });
+    </script>
   </body>
 </html>

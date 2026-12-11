@@ -9,11 +9,11 @@ const doctors = [
     imageClassName: "object-[center_18%] scale-[1.18]",
     modalImageClassName: "object-[center_10%]",
     delay: 100,
-    email: "clinicabarajas@gmail.com",
+    email: "info@clinicabarajas.com",
     images: ["/hero/Dr-Jose-Juan.webp", "/hero/Dr-Jose-Juan2.webp"],
-    fullText: `El Dr. J.J. Barajas, médico otorrinolaringólogo, nace en Santa Cruz de Tenerife, obtiene la licenciatura en Medicina y Cirugía en la Universidad de Navarra. Continúa su formación en el Reino Unido donde obtenie el diploma en Laringología y Otología por el Real Colegio de Cirujanos de Londres.
+    fullText: `El Dr. J.J. Barajas, médico otorrinolaringólogo, nace en Santa Cruz de Tenerife, obtiene la licenciatura en Medicina y Cirugía en la Universidad de Navarra. Continúa su formación en el Reino Unido donde obtiene el diploma en Laringología y Otología por el Real Colegio de Cirujanos de Londres.
 
-Recibe la Beca Fulbrigth y acude a la Fundación de Otología de los Ángeles (EEUU) y a la Universidad de California (UCLA) donde investiga la fisiología de la cóclea. Becado en el Hospital Universitario de Odense en Dinamarca. Becado por la Fundación Alexander von Humboldt, acude al Departamento de Neurología de la Universidad de Ulm en Alemania, para llevar a cabo estudios de electrofisiología auditiva.
+Recibe la Beca Fulbright y acude a la Fundación de Otología de Los Ángeles (EEUU) y a la Universidad de California (UCLA) donde investiga la fisiología de la cóclea. Becado en el Hospital Universitario de Odense en Dinamarca. Becado por la Fundación Alexander von Humboldt, acude al Departamento de Neurología de la Universidad de Ulm en Alemania, para llevar a cabo estudios de electrofisiología auditiva.
 
 El reconocimiento internacional del Dr. Barajas queda constatado al formar parte de los principales comités ejecutivos de las asociaciones relacionadas con su especialidad, ocupando el cargo de presidente de la International Societies of Audiology y de la Association of Physicians in Audiology. Ha sido presidente y organizador del IV Congreso Internacional de Medicina Audiológica, el XX Congreso Internacional de Audiología, el XVIII Simposium Bianual de la Sociedad Internacional de Audiometrías Electrofisiológicas y el IX Congreso de la Federación Europea de Sociedades de Audiología. En el año 2017 recibe el premio International Award for Hearing otorgado por la Academia Americana de Audiología.
 
@@ -30,7 +30,7 @@ El Dr. Barajas ha fundamentado este prestigio en un trabajo de investigación de
     images: ["/hero/ayoze.jpg", "/hero/ayoze2.jpg"],
     fullText: `El Dr. Ayoze Lemes Robayna es especialista en Otorrinolaringología y Cirugía de Cabeza y Cuello, nacido en Lanzarote. Se licenció en Medicina por la Universidad de Granada y completó su formación como especialista en el Hospital Universitario de Albacete. Actualmente trabaja como otorrinolaringólogo en el Hospital Universitario Nuestra Señora de Candelaria (Tenerife) y ha compaginado su actividad asistencial con la docencia como profesor externo en la Universidad de La Laguna. Cuenta con el título Fellow of the European Board of ORL-HNS (FEBEORL-HNS) y ha realizado estancias formativas en centros de referencia internacionales, como la University of Miami (Estados Unidos) o el Guy's and St Thomas' NHS Foundation Trust (Londres), ampliando su formación en rinología.
 
-Sus áreas de especial interés incluyen la rinología y la otorrinolaringología pediátrica enfocado en el diagnóstico y tratamiento de la apnea obstructiva del sueño infantil, ofreciendo una atención médica actualizada y basada en la evidencia.`,
+Sus áreas de especial interés incluyen la rinología y la otorrinolaringología pediátrica enfocada en el diagnóstico y tratamiento de la apnea obstructiva del sueño infantil, ofreciendo una atención médica actualizada y basada en la evidencia.`,
   },
   {
     name: "Dr. Francisco González Sammarco",
@@ -59,7 +59,7 @@ Actualmente, compagina su actividad asistencial en el Hospital Universitario Nue
     images: ["/hero/Franz-Zenker-03.webp", "/hero/Franz-Zenker-04.webp"],
     fullText: `Franz Zenker es psicólogo especialista en audición y lenguaje y técnico superior en audiología protésica. Ha ejercido roles destacados como secretario científico en congresos internacionales de la Federación Europea de Audiología (IX EFAS) y de la Sociedad Internacional de Respuestas Evocadas (XVIII IERASG). Fue presidente del VI Congreso Nacional de la Asociación Española de Audiología y recibió becas de la Universidad de Nottingham y la Universidad de Helsinki para cursos avanzados en tinnitus y neurociencia cognitiva.
 
-Zenker es co-fundador, junto al Dr. Barajas, del Spanish Journal of Audiology y editor asociado en revistas como Chilena de Fonoaudiología, AMCAOF (México) y AELFA (España). Su contribución en la Revista de AELFA 2012 le valió un accésit al mejor artículo científico. En 2013 recibió el Premio Nacional de Investigación sobre Discapacidad Auditiva FIAPAS. Del 2014 al 2020 fue presidente de la Asociación Española de Audiología (AEDA).
+Zenker es cofundador, junto al Dr. Barajas, del Spanish Journal of Audiology y editor asociado en revistas como Chilena de Fonoaudiología, AMCAOF (México) y AELFA (España). Su contribución en la Revista de AELFA 2012 le valió un accésit al mejor artículo científico. En 2013 recibió el Premio Nacional de Investigación sobre Discapacidad Auditiva FIAPAS. Del 2014 al 2020 fue presidente de la Asociación Española de Audiología (AEDA).
 
 Con publicaciones en revistas internacionales como The International Journal of Audiology y The International Journal of Psychophysiology, también participó en la obra “The Auditory Steady-State Response: Generation, Recording & Clinical Application”, un manual de referencia en electrofisiología auditiva. Destaca su papel en la validación del Test de Habla en Ruido Matrix junto a la Carl von Ossietzky Universität de Oldenburg (Alemania).
 
@@ -69,14 +69,14 @@ Además, es formador nacional e internacional en cursos de adaptación audioprot
   },
   {
     name: "Natalia Rodríguez Rodríguez",
-    role: "Técnico en Audiología y Audioprótesis",
+    role: "Técnica en Audiología y Audioprótesis",
     img: "/hero/nati.JPG",
     imageClassName: "object-[center_35%] scale-[1.15]",
     delay: 450,
   },
   {
-    name: "Romina Martín Hernandez",
-    role: "Técnico en Cuidados Auxiliares de Enfermería",
+    name: "Romina Martín Hernández",
+    role: "Técnica en Cuidados Auxiliares de Enfermería",
     img: "/hero/romina.webp",
     imageClassName: "object-[center_22%] scale-[1.16]",
     delay: 550,
@@ -115,7 +115,7 @@ export default function DoctorsSection() {
     ),
     doctors.filter((doctor) =>
       [
-        "Romina Martín Hernandez",
+        "Romina Martín Hernández",
         "Beatriz González Rodríguez",
       ].includes(doctor.name)
     ),

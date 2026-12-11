@@ -7,8 +7,8 @@ import {
   saveConsent,
 } from "../lib/consent.js";
 
-const ALL_ACCEPTED = { necessary: true, analytics: true };
-const ONLY_NECESSARY = { necessary: true, analytics: false };
+const ALL_ACCEPTED = { necessary: true, analytics: true, maps: true };
+const ONLY_NECESSARY = { necessary: true, analytics: false, maps: false };
 
 /**
  * Selector de cookies conforme al art. 22.2 LSSI y al RGPD:
@@ -112,7 +112,7 @@ export default function CookieBanner() {
                     En <strong>Clínica Barajas</strong> utilizamos cookies y dispositivos
                     de seguimiento propios y de terceros con fines analíticos, para conocer
                     de forma estadística cómo se navega por la web y mejorar nuestros
-                    servicios. Salvo las cookies técnicas necesarias para el funcionamiento
+                    servicios, y para mostrarte el mapa de Google Maps con nuestra ubicación. Salvo las cookies técnicas necesarias para el funcionamiento
                     del sitio, <strong>no se instalará ninguna cookie sin tu consentimiento
                     expreso</strong>. Puedes aceptarlas, rechazarlas o configurarlas de
                     forma granular.
@@ -227,6 +227,14 @@ export default function CookieBanner() {
                   detail="Duración: 13 meses. Sólo se instalan si las aceptas aquí. Si las rechazas o retiras tu consentimiento, se eliminan de tu navegador."
                   checked={cookieSettings.analytics}
                   onToggle={() => toggleCookie("analytics")}
+                />
+
+                <CookieCategory
+                  title="Mapas (Google Maps)"
+                  description="Muestra automáticamente el mapa de Google Maps con la ubicación de la clínica. Al cargarse, Google recibe datos de tu navegación (como tu dirección IP) y puede instalar sus propias cookies."
+                  detail="Si no lo activas, verás un aviso en lugar del mapa y podrás cargarlo puntualmente con un clic o abrirlo en Google Maps."
+                  checked={cookieSettings.maps}
+                  onToggle={() => toggleCookie("maps")}
                 />
               </div>
 
